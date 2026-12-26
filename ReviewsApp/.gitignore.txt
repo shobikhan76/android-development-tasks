@@ -1,0 +1,20 @@
+
+# Gradle
+.gradle/
+build/
+
+# Android generated files
+**/build/
+local.properties
+*.iml
+.idea/
+.cxx/
+.externalNativeBuild/
+
+# APK and AAB files
+*.apk
+*.aab
+
+# OS files
+.DS_Store
+Thumbs.db
