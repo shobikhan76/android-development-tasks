@@ -1,0 +1,360 @@
+-- Merging decision tree log ---
+provider#com.example.photochooser.PhotoFileProvider
+INJECTED from F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:5:9-12:20
+	android:grantUriPermissions
+		ADDED from F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:9:13-47
+	android:authorities
+		INJECTED from F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml
+		ADDED from F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:7:13-64
+	android:exported
+		ADDED from F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:8:13-37
+	android:name
+		ADDED from F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:6:13-46
+manifest
+ADDED from F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:1:1-20:12
+INJECTED from F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:1:1-20:12
+INJECTED from F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:1:1-20:12
+INJECTED from F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:1:1-20:12
+MERGED from [androidx.activity:activity:1.10.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\bfb6d169392069d7a474ae0c7898167e\workspace\transformed\activity-1.10.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\7839b267ee114c6325c849898ee2b49e\workspace\transformed\autofill-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.compose.material3:material3-android:1.3.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\98ff2a42fa16143ca5261a42f02f327b\workspace\transformed\material3-release\AndroidManifest.xml:17:1-22:12
+MERGED from [io.coil-kt.coil3:coil-compose-android:3.3.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\bbb28280f49cc0196fb8689ab320b43d\workspace\transformed\coil-compose-release\AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt.coil3:coil-compose-core-android:3.3.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\3ecde13d7e62e7279b55de06d79a1285\workspace\transformed\coil-compose-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\d2ceba776d886d0d4179ab723ff5496f\workspace\transformed\ui-tooling-data\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\fc1b49af2137b60538d4e7e0bea84f41\workspace\transformed\foundation-layout\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\551a54cdfc82bdd92970580d125b3f8f\workspace\transformed\foundation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\fa3acb0a1e5cab585bd4a9c2ec19aea2\workspace\transformed\animation\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\1a1b10b1fa061d017bed78d5501771db\workspace\transformed\animation-core\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\2182158fb969f9f691b99e59628f152a\workspace\transformed\ui-unit\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\08b3b8529508b07ede5d597420a35c54\workspace\transformed\ui-graphics-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\6b98f26673baa5a9a38c89b750c19980\workspace\transformed\ui-geometry\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\2459df2491595e60ed78199f15201e51\workspace\transformed\ui-tooling-preview\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\229dcdec451741171ae0f143b6bcf88e\workspace\transformed\ui-tooling\AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.compose.material:material-android:1.7.6] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\3c2acd4780c626f123b9259b084c964a\workspace\transformed\material-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.7.6] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\e9b199b5a637e52029ce3e9514d98d95\workspace\transformed\material-ripple-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\af6ed40fa3b3a365fafd63911d1b711a\workspace\transformed\ui-util\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\5149358f88408198257f94eb5cc27fde\workspace\transformed\ui-text\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\303b758a30161e1ac2cb70fdb54513e5\workspace\transformed\emoji2-1.4.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\0ee7acb21b641785e4c549106ae4ce49\workspace\transformed\graphics-path-1.0.1\AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt.coil3:coil-android:3.3.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\fc7053d16722114dd554c81e23bac4ee\workspace\transformed\coil-release\AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt.coil3:coil-core-android:3.3.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\f4728d98ea90368ccd46ecd7231c954f\workspace\transformed\coil-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\931dd7d24d39635399374337d1eead2a\workspace\transformed\appcompat-resources-1.7.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\da9ec41e592ce62a9bcfb885f941f1ab\workspace\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\41c450b8ec629381cce0703a1834c984\workspace\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.15.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a148f4041d78a07106c0852eeb82b9d7\workspace\transformed\core-1.15.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.3.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\e9282f02311221848ef76c2cac23b369\workspace\transformed\savedstate-ktx-1.3.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-android:1.3.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a793452314292b5faadede3bbde8a855\workspace\transformed\savedstate-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-compose-android:1.3.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\77af4e3f3b24200cc2d5f1853acc3564\workspace\transformed\savedstate-compose-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\f6683d4b3149ad6f1e48ecf96db97047\workspace\transformed\runtime\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\65cee18ce73975797939d96bfee4b6a3\workspace\transformed\runtime-annotation\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\b48586511811cfac2eedc63d1aeba6da\workspace\transformed\runtime-saveable\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\fa6f36426e33b1d7134a19654d4a06b8\workspace\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.9.4] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\d6c39cfc97efa9e0e0c6c2e3102c7827\workspace\transformed\lifecycle-runtime-compose-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.9.4] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\4c3f000ccb2e00f1623ac22f3a54dfb2\workspace\transformed\lifecycle-livedata-core-2.9.4\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.4] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\16cd5936a692d5cdb4e029ade7066e7a\workspace\transformed\lifecycle-viewmodel-savedstate-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.4] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\2092d15f0e8110fad7c383ced5751237\workspace\transformed\lifecycle-runtime-ktx\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.9.4] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\7f1f613a2cb40b86740ccf727d6da27b\workspace\transformed\lifecycle-runtime-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.9.4] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a59a75c13e441b84001e270c05918d63\workspace\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.4] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\caf5de8281dfd8f564d70fe9caadce74\workspace\transformed\lifecycle-viewmodel-ktx-2.9.4\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.9.4] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\efa49728cf0a6c4e5d12690e0d41cd87\workspace\transformed\lifecycle-viewmodel-compose-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.6] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\dd5941daa18a1b1d16adc5203321bcad\workspace\transformed\material-icons-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.37.3] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\35603deac5f5dfb0b4419fcddacd365d\workspace\transformed\accompanist-drawablepainter-0.37.3\AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.compose.ui:ui-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a43c1c2e184d2bf4d2b11a67064a4435\workspace\transformed\ui-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-ktx:1.10.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\7877c13bea24e316c31ace10a8b8dade\workspace\transformed\activity-ktx-1.10.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-compose:1.10.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\aa56056068422a6653272e3e52bd31eb\workspace\transformed\activity-compose-1.10.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\3c893e299453bb23384a52b69c347707\workspace\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.15.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\698b27b412499bdf3b259a06534b8024\workspace\transformed\core-ktx-1.15.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\e64425dfdbcf7ba3c6da638a5f020379\workspace\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\3c8a5dda0218dbd11822f8dc5f65bf49\workspace\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\8dde4fa7315ac2b0cc38ed83b0aaef80\workspace\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\b29ab40a63047060debf76ab6ac11868\workspace\transformed\tracing-1.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\aeefcb7a362538815763934d69bd5f9a\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\33999394ed9d62a3887448766b345030\workspace\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.exifinterface:exifinterface:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\3fe2900d622949762d761628bed0b796\workspace\transformed\exifinterface-1.4.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\63d33b1dbf74f4ad4edab272dfdd92ea\workspace\transformed\core-viewtree-1.0.0\AndroidManifest.xml:2:1-7:12
+	package
+		INJECTED from F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:1:11-69
+uses-feature#android.hardware.camera.any
+ADDED from F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:2:5-89
+	android:required
+		ADDED from F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:2:62-86
+	android:name
+		ADDED from F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:2:19-61
+application
+ADDED from F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:3:5-19:19
+INJECTED from F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:3:5-19:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\229dcdec451741171ae0f143b6bcf88e\workspace\transformed\ui-tooling\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\229dcdec451741171ae0f143b6bcf88e\workspace\transformed\ui-tooling\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\303b758a30161e1ac2cb70fdb54513e5\workspace\transformed\emoji2-1.4.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\303b758a30161e1ac2cb70fdb54513e5\workspace\transformed\emoji2-1.4.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.15.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a148f4041d78a07106c0852eeb82b9d7\workspace\transformed\core-1.15.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.15.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a148f4041d78a07106c0852eeb82b9d7\workspace\transformed\core-1.15.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\fa6f36426e33b1d7134a19654d4a06b8\workspace\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\fa6f36426e33b1d7134a19654d4a06b8\workspace\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\8dde4fa7315ac2b0cc38ed83b0aaef80\workspace\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\8dde4fa7315ac2b0cc38ed83b0aaef80\workspace\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\aeefcb7a362538815763934d69bd5f9a\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\aeefcb7a362538815763934d69bd5f9a\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.15.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a148f4041d78a07106c0852eeb82b9d7\workspace\transformed\core-1.15.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:4:9-35
+	android:label
+		ADDED from F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:3:45-73
+	android:allowBackup
+		ADDED from F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:3:18-44
+	android:theme
+		ADDED from F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:4:36-99
+activity#com.example.photochooser.MainActivity
+ADDED from F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:13:9-18:20
+	android:exported
+		ADDED from F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:13:48-71
+	android:name
+		ADDED from F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:13:19-47
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:14:13-17:29
+action#android.intent.action.MAIN
+ADDED from F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:15:17-69
+	android:name
+		ADDED from F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:15:25-66
+category#android.intent.category.LAUNCHER
+ADDED from F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:16:17-77
+	android:name
+		ADDED from F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:16:27-74
+meta-data#android.support.FILE_PROVIDER_PATHS
+ADDED from F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:10:13-11:54
+	android:resource
+		ADDED from F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:11:17-51
+	android:name
+		ADDED from F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:10:24-74
+uses-sdk
+INJECTED from F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml
+INJECTED from F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml
+MERGED from [androidx.activity:activity:1.10.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\bfb6d169392069d7a474ae0c7898167e\workspace\transformed\activity-1.10.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.10.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\bfb6d169392069d7a474ae0c7898167e\workspace\transformed\activity-1.10.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\7839b267ee114c6325c849898ee2b49e\workspace\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\7839b267ee114c6325c849898ee2b49e\workspace\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.compose.material3:material3-android:1.3.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\98ff2a42fa16143ca5261a42f02f327b\workspace\transformed\material3-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\98ff2a42fa16143ca5261a42f02f327b\workspace\transformed\material3-release\AndroidManifest.xml:20:5-44
+MERGED from [io.coil-kt.coil3:coil-compose-android:3.3.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\bbb28280f49cc0196fb8689ab320b43d\workspace\transformed\coil-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt.coil3:coil-compose-android:3.3.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\bbb28280f49cc0196fb8689ab320b43d\workspace\transformed\coil-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt.coil3:coil-compose-core-android:3.3.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\3ecde13d7e62e7279b55de06d79a1285\workspace\transformed\coil-compose-core-release\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt.coil3:coil-compose-core-android:3.3.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\3ecde13d7e62e7279b55de06d79a1285\workspace\transformed\coil-compose-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\d2ceba776d886d0d4179ab723ff5496f\workspace\transformed\ui-tooling-data\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\d2ceba776d886d0d4179ab723ff5496f\workspace\transformed\ui-tooling-data\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\fc1b49af2137b60538d4e7e0bea84f41\workspace\transformed\foundation-layout\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\fc1b49af2137b60538d4e7e0bea84f41\workspace\transformed\foundation-layout\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\551a54cdfc82bdd92970580d125b3f8f\workspace\transformed\foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\551a54cdfc82bdd92970580d125b3f8f\workspace\transformed\foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\fa3acb0a1e5cab585bd4a9c2ec19aea2\workspace\transformed\animation\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\fa3acb0a1e5cab585bd4a9c2ec19aea2\workspace\transformed\animation\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\1a1b10b1fa061d017bed78d5501771db\workspace\transformed\animation-core\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\1a1b10b1fa061d017bed78d5501771db\workspace\transformed\animation-core\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\2182158fb969f9f691b99e59628f152a\workspace\transformed\ui-unit\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\2182158fb969f9f691b99e59628f152a\workspace\transformed\ui-unit\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\08b3b8529508b07ede5d597420a35c54\workspace\transformed\ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\08b3b8529508b07ede5d597420a35c54\workspace\transformed\ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\6b98f26673baa5a9a38c89b750c19980\workspace\transformed\ui-geometry\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\6b98f26673baa5a9a38c89b750c19980\workspace\transformed\ui-geometry\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\2459df2491595e60ed78199f15201e51\workspace\transformed\ui-tooling-preview\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\2459df2491595e60ed78199f15201e51\workspace\transformed\ui-tooling-preview\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\229dcdec451741171ae0f143b6bcf88e\workspace\transformed\ui-tooling\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\229dcdec451741171ae0f143b6bcf88e\workspace\transformed\ui-tooling\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-android:1.7.6] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\3c2acd4780c626f123b9259b084c964a\workspace\transformed\material-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.7.6] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\3c2acd4780c626f123b9259b084c964a\workspace\transformed\material-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.6] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\e9b199b5a637e52029ce3e9514d98d95\workspace\transformed\material-ripple-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.6] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\e9b199b5a637e52029ce3e9514d98d95\workspace\transformed\material-ripple-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\af6ed40fa3b3a365fafd63911d1b711a\workspace\transformed\ui-util\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\af6ed40fa3b3a365fafd63911d1b711a\workspace\transformed\ui-util\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\5149358f88408198257f94eb5cc27fde\workspace\transformed\ui-text\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\5149358f88408198257f94eb5cc27fde\workspace\transformed\ui-text\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\303b758a30161e1ac2cb70fdb54513e5\workspace\transformed\emoji2-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\303b758a30161e1ac2cb70fdb54513e5\workspace\transformed\emoji2-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\0ee7acb21b641785e4c549106ae4ce49\workspace\transformed\graphics-path-1.0.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\0ee7acb21b641785e4c549106ae4ce49\workspace\transformed\graphics-path-1.0.1\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt.coil3:coil-android:3.3.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\fc7053d16722114dd554c81e23bac4ee\workspace\transformed\coil-release\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt.coil3:coil-android:3.3.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\fc7053d16722114dd554c81e23bac4ee\workspace\transformed\coil-release\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt.coil3:coil-core-android:3.3.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\f4728d98ea90368ccd46ecd7231c954f\workspace\transformed\coil-core-release\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt.coil3:coil-core-android:3.3.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\f4728d98ea90368ccd46ecd7231c954f\workspace\transformed\coil-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\931dd7d24d39635399374337d1eead2a\workspace\transformed\appcompat-resources-1.7.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\931dd7d24d39635399374337d1eead2a\workspace\transformed\appcompat-resources-1.7.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\da9ec41e592ce62a9bcfb885f941f1ab\workspace\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\da9ec41e592ce62a9bcfb885f941f1ab\workspace\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\41c450b8ec629381cce0703a1834c984\workspace\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\41c450b8ec629381cce0703a1834c984\workspace\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.15.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a148f4041d78a07106c0852eeb82b9d7\workspace\transformed\core-1.15.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.15.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a148f4041d78a07106c0852eeb82b9d7\workspace\transformed\core-1.15.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.3.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\e9282f02311221848ef76c2cac23b369\workspace\transformed\savedstate-ktx-1.3.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.3.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\e9282f02311221848ef76c2cac23b369\workspace\transformed\savedstate-ktx-1.3.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.3.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a793452314292b5faadede3bbde8a855\workspace\transformed\savedstate-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.3.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a793452314292b5faadede3bbde8a855\workspace\transformed\savedstate-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-compose-android:1.3.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\77af4e3f3b24200cc2d5f1853acc3564\workspace\transformed\savedstate-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-compose-android:1.3.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\77af4e3f3b24200cc2d5f1853acc3564\workspace\transformed\savedstate-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\f6683d4b3149ad6f1e48ecf96db97047\workspace\transformed\runtime\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\f6683d4b3149ad6f1e48ecf96db97047\workspace\transformed\runtime\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\65cee18ce73975797939d96bfee4b6a3\workspace\transformed\runtime-annotation\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\65cee18ce73975797939d96bfee4b6a3\workspace\transformed\runtime-annotation\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\b48586511811cfac2eedc63d1aeba6da\workspace\transformed\runtime-saveable\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\b48586511811cfac2eedc63d1aeba6da\workspace\transformed\runtime-saveable\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\fa6f36426e33b1d7134a19654d4a06b8\workspace\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\fa6f36426e33b1d7134a19654d4a06b8\workspace\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.9.4] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\d6c39cfc97efa9e0e0c6c2e3102c7827\workspace\transformed\lifecycle-runtime-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.9.4] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\d6c39cfc97efa9e0e0c6c2e3102c7827\workspace\transformed\lifecycle-runtime-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.9.4] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\4c3f000ccb2e00f1623ac22f3a54dfb2\workspace\transformed\lifecycle-livedata-core-2.9.4\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.9.4] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\4c3f000ccb2e00f1623ac22f3a54dfb2\workspace\transformed\lifecycle-livedata-core-2.9.4\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.4] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\16cd5936a692d5cdb4e029ade7066e7a\workspace\transformed\lifecycle-viewmodel-savedstate-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.4] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\16cd5936a692d5cdb4e029ade7066e7a\workspace\transformed\lifecycle-viewmodel-savedstate-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.4] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\2092d15f0e8110fad7c383ced5751237\workspace\transformed\lifecycle-runtime-ktx\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.4] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\2092d15f0e8110fad7c383ced5751237\workspace\transformed\lifecycle-runtime-ktx\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.9.4] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\7f1f613a2cb40b86740ccf727d6da27b\workspace\transformed\lifecycle-runtime-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.9.4] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\7f1f613a2cb40b86740ccf727d6da27b\workspace\transformed\lifecycle-runtime-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.9.4] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a59a75c13e441b84001e270c05918d63\workspace\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.9.4] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a59a75c13e441b84001e270c05918d63\workspace\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.4] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\caf5de8281dfd8f564d70fe9caadce74\workspace\transformed\lifecycle-viewmodel-ktx-2.9.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.4] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\caf5de8281dfd8f564d70fe9caadce74\workspace\transformed\lifecycle-viewmodel-ktx-2.9.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.9.4] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\efa49728cf0a6c4e5d12690e0d41cd87\workspace\transformed\lifecycle-viewmodel-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.9.4] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\efa49728cf0a6c4e5d12690e0d41cd87\workspace\transformed\lifecycle-viewmodel-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.6] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\dd5941daa18a1b1d16adc5203321bcad\workspace\transformed\material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.6] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\dd5941daa18a1b1d16adc5203321bcad\workspace\transformed\material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.37.3] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\35603deac5f5dfb0b4419fcddacd365d\workspace\transformed\accompanist-drawablepainter-0.37.3\AndroidManifest.xml:21:5-44
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.37.3] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\35603deac5f5dfb0b4419fcddacd365d\workspace\transformed\accompanist-drawablepainter-0.37.3\AndroidManifest.xml:21:5-44
+MERGED from [androidx.compose.ui:ui-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a43c1c2e184d2bf4d2b11a67064a4435\workspace\transformed\ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a43c1c2e184d2bf4d2b11a67064a4435\workspace\transformed\ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.10.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\7877c13bea24e316c31ace10a8b8dade\workspace\transformed\activity-ktx-1.10.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.10.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\7877c13bea24e316c31ace10a8b8dade\workspace\transformed\activity-ktx-1.10.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.10.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\aa56056068422a6653272e3e52bd31eb\workspace\transformed\activity-compose-1.10.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.10.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\aa56056068422a6653272e3e52bd31eb\workspace\transformed\activity-compose-1.10.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\3c893e299453bb23384a52b69c347707\workspace\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\3c893e299453bb23384a52b69c347707\workspace\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.15.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\698b27b412499bdf3b259a06534b8024\workspace\transformed\core-ktx-1.15.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.15.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\698b27b412499bdf3b259a06534b8024\workspace\transformed\core-ktx-1.15.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\e64425dfdbcf7ba3c6da638a5f020379\workspace\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\e64425dfdbcf7ba3c6da638a5f020379\workspace\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\3c8a5dda0218dbd11822f8dc5f65bf49\workspace\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\3c8a5dda0218dbd11822f8dc5f65bf49\workspace\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\8dde4fa7315ac2b0cc38ed83b0aaef80\workspace\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\8dde4fa7315ac2b0cc38ed83b0aaef80\workspace\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\b29ab40a63047060debf76ab6ac11868\workspace\transformed\tracing-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\b29ab40a63047060debf76ab6ac11868\workspace\transformed\tracing-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\aeefcb7a362538815763934d69bd5f9a\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\aeefcb7a362538815763934d69bd5f9a\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\33999394ed9d62a3887448766b345030\workspace\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\33999394ed9d62a3887448766b345030\workspace\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.exifinterface:exifinterface:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\3fe2900d622949762d761628bed0b796\workspace\transformed\exifinterface-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.exifinterface:exifinterface:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\3fe2900d622949762d761628bed0b796\workspace\transformed\exifinterface-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\63d33b1dbf74f4ad4edab272dfdd92ea\workspace\transformed\core-viewtree-1.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\63d33b1dbf74f4ad4edab272dfdd92ea\workspace\transformed\core-viewtree-1.0.0\AndroidManifest.xml:5:5-44
+	android:targetSdkVersion
+		INJECTED from F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\229dcdec451741171ae0f143b6bcf88e\workspace\transformed\ui-tooling\AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\229dcdec451741171ae0f143b6bcf88e\workspace\transformed\ui-tooling\AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\229dcdec451741171ae0f143b6bcf88e\workspace\transformed\ui-tooling\AndroidManifest.xml:24:13-71
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\303b758a30161e1ac2cb70fdb54513e5\workspace\transformed\emoji2-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\fa6f36426e33b1d7134a19654d4a06b8\workspace\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\fa6f36426e33b1d7134a19654d4a06b8\workspace\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\8dde4fa7315ac2b0cc38ed83b0aaef80\workspace\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\8dde4fa7315ac2b0cc38ed83b0aaef80\workspace\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\303b758a30161e1ac2cb70fdb54513e5\workspace\transformed\emoji2-1.4.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\303b758a30161e1ac2cb70fdb54513e5\workspace\transformed\emoji2-1.4.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\303b758a30161e1ac2cb70fdb54513e5\workspace\transformed\emoji2-1.4.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\303b758a30161e1ac2cb70fdb54513e5\workspace\transformed\emoji2-1.4.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\303b758a30161e1ac2cb70fdb54513e5\workspace\transformed\emoji2-1.4.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\303b758a30161e1ac2cb70fdb54513e5\workspace\transformed\emoji2-1.4.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\303b758a30161e1ac2cb70fdb54513e5\workspace\transformed\emoji2-1.4.0\AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a148f4041d78a07106c0852eeb82b9d7\workspace\transformed\core-1.15.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.15.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a148f4041d78a07106c0852eeb82b9d7\workspace\transformed\core-1.15.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.15.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a148f4041d78a07106c0852eeb82b9d7\workspace\transformed\core-1.15.0\AndroidManifest.xml:23:9-81
+permission#com.example.photochooser.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a148f4041d78a07106c0852eeb82b9d7\workspace\transformed\core-1.15.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.15.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a148f4041d78a07106c0852eeb82b9d7\workspace\transformed\core-1.15.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.15.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a148f4041d78a07106c0852eeb82b9d7\workspace\transformed\core-1.15.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a148f4041d78a07106c0852eeb82b9d7\workspace\transformed\core-1.15.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.15.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a148f4041d78a07106c0852eeb82b9d7\workspace\transformed\core-1.15.0\AndroidManifest.xml:26:22-94
+uses-permission#com.example.photochooser.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a148f4041d78a07106c0852eeb82b9d7\workspace\transformed\core-1.15.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.15.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a148f4041d78a07106c0852eeb82b9d7\workspace\transformed\core-1.15.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\fa6f36426e33b1d7134a19654d4a06b8\workspace\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\fa6f36426e33b1d7134a19654d4a06b8\workspace\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\fa6f36426e33b1d7134a19654d4a06b8\workspace\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:50:25-92

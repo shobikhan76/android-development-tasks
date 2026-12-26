@@ -1,0 +1,152 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.photochooser"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="29"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-feature
+11-->F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:2:5-89
+12        android:name="android.hardware.camera.any"
+12-->F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:2:19-61
+13        android:required="false" />
+13-->F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:2:62-86
+14
+15    <permission
+15-->[androidx.core:core:1.15.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a148f4041d78a07106c0852eeb82b9d7\workspace\transformed\core-1.15.0\AndroidManifest.xml:22:5-24:47
+16        android:name="com.example.photochooser.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+16-->[androidx.core:core:1.15.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a148f4041d78a07106c0852eeb82b9d7\workspace\transformed\core-1.15.0\AndroidManifest.xml:23:9-81
+17        android:protectionLevel="signature" />
+17-->[androidx.core:core:1.15.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a148f4041d78a07106c0852eeb82b9d7\workspace\transformed\core-1.15.0\AndroidManifest.xml:24:9-44
+18
+19    <uses-permission android:name="com.example.photochooser.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+19-->[androidx.core:core:1.15.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a148f4041d78a07106c0852eeb82b9d7\workspace\transformed\core-1.15.0\AndroidManifest.xml:26:5-97
+19-->[androidx.core:core:1.15.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a148f4041d78a07106c0852eeb82b9d7\workspace\transformed\core-1.15.0\AndroidManifest.xml:26:22-94
+20
+21    <application
+21-->F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:3:5-19:19
+22        android:allowBackup="true"
+22-->F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:3:18-44
+23        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+23-->[androidx.core:core:1.15.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a148f4041d78a07106c0852eeb82b9d7\workspace\transformed\core-1.15.0\AndroidManifest.xml:28:18-86
+24        android:debuggable="true"
+25        android:extractNativeLibs="false"
+26        android:label="PhotoChooser"
+26-->F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:3:45-73
+27        android:supportsRtl="true"
+27-->F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:4:9-35
+28        android:testOnly="true"
+29        android:theme="@android:style/Theme.Material.Light.NoActionBar" >
+29-->F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:4:36-99
+30        <provider
+31            android:name="com.example.photochooser.PhotoFileProvider"
+31-->F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:6:13-46
+32            android:authorities="com.example.photochooser.fileprovider"
+32-->F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:7:13-64
+33            android:exported="false"
+33-->F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:8:13-37
+34            android:grantUriPermissions="true" >
+34-->F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:9:13-47
+35            <meta-data
+35-->F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:10:13-11:54
+36                android:name="android.support.FILE_PROVIDER_PATHS"
+36-->F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:10:24-74
+37                android:resource="@xml/file_paths" />
+37-->F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:11:17-51
+38        </provider>
+39
+40        <activity
+40-->F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:13:9-18:20
+41            android:name="com.example.photochooser.MainActivity"
+41-->F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:13:19-47
+42            android:exported="true" >
+42-->F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:13:48-71
+43            <intent-filter>
+43-->F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:14:13-17:29
+44                <action android:name="android.intent.action.MAIN" />
+44-->F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:15:17-69
+44-->F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:15:25-66
+45
+46                <category android:name="android.intent.category.LAUNCHER" />
+46-->F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:16:17-77
+46-->F:\Android course\android-development-tasks\PhotoChooser\app\src\main\AndroidManifest.xml:16:27-74
+47            </intent-filter>
+48        </activity>
+49        <activity
+49-->[androidx.compose.ui:ui-tooling-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\229dcdec451741171ae0f143b6bcf88e\workspace\transformed\ui-tooling\AndroidManifest.xml:23:9-25:39
+50            android:name="androidx.compose.ui.tooling.PreviewActivity"
+50-->[androidx.compose.ui:ui-tooling-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\229dcdec451741171ae0f143b6bcf88e\workspace\transformed\ui-tooling\AndroidManifest.xml:24:13-71
+51            android:exported="true" />
+51-->[androidx.compose.ui:ui-tooling-android:1.9.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\229dcdec451741171ae0f143b6bcf88e\workspace\transformed\ui-tooling\AndroidManifest.xml:25:13-36
+52
+53        <provider
+53-->[androidx.emoji2:emoji2:1.4.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\303b758a30161e1ac2cb70fdb54513e5\workspace\transformed\emoji2-1.4.0\AndroidManifest.xml:24:9-32:20
+54            android:name="androidx.startup.InitializationProvider"
+54-->[androidx.emoji2:emoji2:1.4.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\303b758a30161e1ac2cb70fdb54513e5\workspace\transformed\emoji2-1.4.0\AndroidManifest.xml:25:13-67
+55            android:authorities="com.example.photochooser.androidx-startup"
+55-->[androidx.emoji2:emoji2:1.4.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\303b758a30161e1ac2cb70fdb54513e5\workspace\transformed\emoji2-1.4.0\AndroidManifest.xml:26:13-68
+56            android:exported="false" >
+56-->[androidx.emoji2:emoji2:1.4.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\303b758a30161e1ac2cb70fdb54513e5\workspace\transformed\emoji2-1.4.0\AndroidManifest.xml:27:13-37
+57            <meta-data
+57-->[androidx.emoji2:emoji2:1.4.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\303b758a30161e1ac2cb70fdb54513e5\workspace\transformed\emoji2-1.4.0\AndroidManifest.xml:29:13-31:52
+58                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+58-->[androidx.emoji2:emoji2:1.4.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\303b758a30161e1ac2cb70fdb54513e5\workspace\transformed\emoji2-1.4.0\AndroidManifest.xml:30:17-75
+59                android:value="androidx.startup" />
+59-->[androidx.emoji2:emoji2:1.4.0] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\303b758a30161e1ac2cb70fdb54513e5\workspace\transformed\emoji2-1.4.0\AndroidManifest.xml:31:17-49
+60            <meta-data
+60-->[androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\fa6f36426e33b1d7134a19654d4a06b8\workspace\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:29:13-31:52
+61                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+61-->[androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\fa6f36426e33b1d7134a19654d4a06b8\workspace\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:30:17-78
+62                android:value="androidx.startup" />
+62-->[androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\fa6f36426e33b1d7134a19654d4a06b8\workspace\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:31:17-49
+63            <meta-data
+63-->[androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:29:13-31:52
+64                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+64-->[androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:30:17-85
+65                android:value="androidx.startup" />
+65-->[androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:31:17-49
+66        </provider>
+67
+68        <receiver
+68-->[androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:34:9-52:20
+69            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+69-->[androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:35:13-76
+70            android:directBootAware="false"
+70-->[androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:36:13-44
+71            android:enabled="true"
+71-->[androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:37:13-35
+72            android:exported="true"
+72-->[androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:38:13-36
+73            android:permission="android.permission.DUMP" >
+73-->[androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:39:13-57
+74            <intent-filter>
+74-->[androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:40:13-42:29
+75                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+75-->[androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:41:17-91
+75-->[androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:41:25-88
+76            </intent-filter>
+77            <intent-filter>
+77-->[androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:43:13-45:29
+78                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+78-->[androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:44:17-85
+78-->[androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:44:25-82
+79            </intent-filter>
+80            <intent-filter>
+80-->[androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:46:13-48:29
+81                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+81-->[androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:47:17-88
+81-->[androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:47:25-85
+82            </intent-filter>
+83            <intent-filter>
+83-->[androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:49:13-51:29
+84                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+84-->[androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:50:17-95
+84-->[androidx.profileinstaller:profileinstaller:1.4.1] C:\Users\HADIA COMPUTERS\.gradle\caches\9.3.0\transforms\a05a6f64e2eea930848bcdc296e480f3\workspace\transformed\profileinstaller-1.4.1\AndroidManifest.xml:50:25-92
+85            </intent-filter>
+86        </receiver>
+87    </application>
+88
+89</manifest>
